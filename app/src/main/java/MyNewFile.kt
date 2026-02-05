@@ -1,8 +1,6 @@
 import android.util.Log
 
-object MyNewFile {
-    fun printLines() {
+fun main() {
         Log.d("MyNewFile", "Hello World")
         Log.d("MyNewFile", "Today I am learning android")
     }
-}
